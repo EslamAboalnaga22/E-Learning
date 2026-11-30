@@ -11,6 +11,13 @@ A robust, scalable, and user-friendly E-Learning management system built to stre
 
 ---
 
+## 🎥 Project Showcase
+
+Check out my LinkedIn post to see the project in action:
+
+🔗 [View Project on LinkedIn](https://lnkd.in/p/eUUC5R_t)
+---
+
 ## 🚀 Technologies Used
 
 * **Framework:** .NET Core / ASP.NET Web API (C#)
